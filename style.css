@@ -192,3 +192,26 @@ button:hover {
     font-size: 1.1rem;
     margin-bottom: 5px;
 }
+/* Caixa em volta do texto da seção Sobre Mim */
+.sobre-texto {
+    max-width: 1000px;
+    width: 100%;
+
+    margin: 0 auto 10px auto;
+
+    padding: 20px;
+
+    background-color: white;
+
+    border: 1px solid #0b52bb;
+    border-radius: 8px;
+}
+
+
+.sobre-texto p {
+    margin-bottom: 15px;
+}
+
+.sobre-texto p:last-child {
+    margin-bottom: 0;
+}
