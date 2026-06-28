@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Eduardo Belon</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Menu de navegação -->
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#sobre">Sobre Mim</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+<!--Seção sobre mim-->
+    <section id="sobre">
+        <h2>Sobre Mim</h2>
+        <p>Olá! Meu nome é Eduardo de Oliveira Belon e sou aluno do curso de Análise e Desenvolvimento de Sistemas
+            através do Centro Universitário Internacional UNINTER. </p>
+
+        <p>Tenho 25 anos, meus hobbies são ciclismo e video game, me interesso por tecnologia e sempre o que mais
+            me despertava curiosidade de manusear e aprender no mundo dos computadores era a parte do hardware. Estou
+            conhecendo o mundo da programação pela primeira vez com este curso e até agora esta sendo uma 
+            experiência muito satisfatória! </p>
+            <img src="imagens/hardwareprog.png" alt="Hardware e programação">
+            
+    </section>
+
+<!--Seção formação-->
+  <section id="formacao">
+    <h2>Formação</h2>
+
+    <div class="curso">
+        <h3>Análise e Desenvolvimento de Sistemas</h3>
+        <p>Cursando</p>
+    </div>
+
+    <div class="curso">
+        <h3>Informática Básica e Avançada</h3>
+        <p>Curso concluído</p>
+    </div>
+
+    <div class="curso">
+        <h3>Hardware</h3>
+        <p>Curso concluído</p>
+    </div>
+
+    <div class="curso">
+        <h3>Idioma</h3>
+        <p>Português</p>
+    </div>
+
+    <img src="imagens/cursos.png" alt="Cursos de tecnologia">
+</section>
+
+<!--Seção portfolio-->
+
+   <section id="portfolio">
+    <h2>Portfólio</h2>
+
+    <div class="projeto">
+        <h3>Portfólio Pessoal</h3>
+
+        <p>
+            Projeto desenvolvido para a disciplina de Fundamentos da Programação Web.
+        </p>
+
+        <p>
+            Neste trabalho foram utilizados HTML,CSS e JavaScript para validação do formulário de contato.
+        </p>
+    </div>
+</section>
+
+<!--Seção contato-->
+   <section id="contato">
+    <h2>Contato</h2>
+
+    <form id="formContato" novalidate>
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome">
+
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" name="email">
+
+        <label for="mensagem">Mensagem:</label>
+        <textarea id="mensagem" name="mensagem"></textarea>
+
+        <button type="submit">Enviar</button>
+        <p id="mensagemStatus"></p>
+    </form>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+
+
+</html>
